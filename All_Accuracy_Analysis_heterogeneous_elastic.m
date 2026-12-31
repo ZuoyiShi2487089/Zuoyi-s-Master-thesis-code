@@ -18,13 +18,13 @@ for M=2:2:6
    
     CG_D_Set_FD_coefficients;
     CG_E_Check_the_stability;
-    CG_F_FD_homogeneous2D;
+    CG_F_FD_heterogeneous2D;
     H_Analytical_Solution;
 
 end
 
 % pause;
-clearvars;clc;close all;
+ clearvars;clc;close all;
 addpath(genpath("Main_codes/"));
 addpath(genpath("ResultFig_heterogeneous/"));
 ResultFig=fullfile('ResultFig_heterogeneous');
