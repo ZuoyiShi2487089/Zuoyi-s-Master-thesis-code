@@ -4,4 +4,5 @@ The code files work in MATLAB and are separated in three kinds: Total running co
 
 In order to display the code in the suitable sequence, I name the function code with 'Z' to ensure them at the end, and name other subroutine with 'A' to 'H' to ensure the sequence follow the workflow. In addition, if a file is used only for CG-FD or SG-FD, the name starts from 'CG' or 'SG'. A special name, 'EE' means this file is related to 'E'. The stability checking of 'CG\_E' is based on the results from 'CG\_EE'. You need to run 'CG\_EE' with '$gammarange=0.1:0.1:0.9$' for the first time to save the workspace.
 
-If I have time, I will upload a menual for more details.
+
+*The first version of files are for the thesis. They have some small issues and will be fixed in the branches.
